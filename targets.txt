@@ -3,3 +3,4 @@ Backbone|https://bb.getbewahr.com/api/health|"status":"ok"
 BDM|https://bb-bdm.getbewahr.com/|
 Бэкофис argentina-team|https://argentina-team.getbewahr.com/api/health|"status":"ok"
 Бэкофис team-test-1|https://team-test-1.getbewahr.com/api/health|"status":"ok"
+Лендинг|https://getbewahr.com/|white-label
