@@ -19,6 +19,7 @@ send() {
   [ -n "${TG_TOKEN:-}" ] && curl -s -m 15 -o /dev/null "https://api.telegram.org/bot${TG_TOKEN}/sendMessage" \
     --data-urlencode "chat_id=${TG_CHAT}" --data-urlencode "text=$1" || true
 }
+[ "${TEST_MSG:-}" = true ] && send "🧪 Внешняя проверка (GitHub) подключена. Сейчас: $( [ "$now" = up ] && echo всё отвечает || echo "$now")"
 if [ "$now" != "$prev" ]; then
   if [ "$now" = up ]; then send "✅ Внешняя проверка: всё снова отвечает."
   else send "🔴 Внешняя проверка (GitHub): не отвечает
