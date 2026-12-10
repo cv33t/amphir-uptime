@@ -1,6 +1,6 @@
 Backbone|https://bb.getbewahr.com/api/health|"status":"ok"
-Диспетчерская|https://bb-crm.getbewahr.com/|
-BDM|https://bb-bdm.getbewahr.com/|
+Диспетчерская|https://dispatch.getbewahr.com/|
+BDM|https://bb.bdm.getbewahr.com/|
 Бэкофис argentina-team|https://argentina-team.getbewahr.com/api/health|"status":"ok"
 Бэкофис team-test-1|https://team-test-1.getbewahr.com/api/health|"status":"ok"
 Лендинг|https://getbewahr.com/|white-label
