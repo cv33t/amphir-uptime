@@ -1,6 +1,6 @@
 Backbone|https://bb.amphir.com/api/health|"status":"ok"
 Диспетчерская|https://dispatch.amphir.com/|
-BDM|https://bb.bdm.amphir.com/|
+BDM|https://bdm.amphir.com/|
 Бэкофис argentina-team|https://argentina-team.amphir.com/api/health|"status":"ok"
 Бэкофис team-test-1|https://team-test-1.amphir.com/api/health|"status":"ok"
 Лендинг|https://amphir.com/|Две стороны одного платежа
